@@ -2,7 +2,7 @@
 @media (max-width: 760px) {
   .app-shell:has(.ae-page, .volunteer-events, .ved) .sidebar { width: 64px; }
   .app-shell:has(.ae-page, .volunteer-events, .ved) .sidebar__logo { width: 48px; padding-left: 5px; }
-  .app-shell:has(.ae-page, .volunteer-events, .ved) .nav-item { position: relative; width: 44px; justify-content: center; padding: 10px; }
+  .app-shell:has(.ae-page, .volunteer-events, .ved) .nav-item { position: relative; width: 44px; justify-content: center; padding: 12px; }
   .app-shell:has(.ae-page, .volunteer-events, .ved) .nav-item__label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   .app-shell:has(.ae-page, .volunteer-events, .ved) .nav-item__badge { position: absolute; top: -3px; right: -3px; min-width: 16px; height: 16px; padding: 0 3px; font-size: 10px; line-height: 16px; }
   .app-shell:has(.volunteer-events, .ved) .app-shell__content { padding: 24px 16px 32px; }

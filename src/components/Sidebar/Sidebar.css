@@ -21,7 +21,7 @@
   padding-left: 8px; /* lines the logo up with the nav icons (.nav-item padding) */
   /* Cap height of the first nav label (105px) lines up with the cap height of the dashboard greeting
      (~104px volunteer, ~106px admin). The nav stays put on every page. */
-  margin-bottom: 7px;
+  margin-bottom: 8px;
 }
 
 /* White logo on the dark sidebar (logo.svg is purple) */
@@ -52,6 +52,12 @@
   transition: background-color 120ms ease, color 120ms ease;
 }
 
+/* Page content renders at --page-zoom 0.9 (AppShell.css) and the sidebar doesn't, so 16px body text
+   is 14.4px on the pages. Match it here; the icons (Sidebar.jsx) step down from 24px to 20px with it. */
+.nav-item__label {
+  font-size: 14.4px;
+}
+
 .nav-item:hover {
   background: rgb(96 120 241 / 0.16); /* --primary-purple; lighter step of the selected pill */
   color: var(--neutral-white);
@@ -69,4 +75,4 @@
 }
 
 /* Unread count on Messages (volunteer inbox) */
-.nav-item__badge { margin-left: auto; min-width: 22px; height: 22px; padding: 0 6px; border-radius: 11px; background: var(--primary-purple); color: var(--neutral-white); font-size: 14px; font-weight: 600; line-height: 22px; text-align: center; }
+.nav-item__badge { margin-left: auto; min-width: 20px; height: 20px; padding: 0 5px; border-radius: 10px; background: var(--primary-purple); color: var(--neutral-white); font-size: 12px; font-weight: 600; line-height: 20px; text-align: center; }
